@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where:*)",
+      "Read(C:\\Users\\DELL\\.claude\\plugins\\cache\\anthropic-agent-skills\\document-skills\\69c0b1a06741\\skills\\skill-creator\\SKILL.md)",
+      "Edit",
+      "Skill(system-info)",
+      "Skill(system-info:*)"
+    ]
+  }
+}
